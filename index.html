@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chaitanya Patil - Java Full Stack Developer specializing in Spring Boot, MySQL, and High-Performance Backend Architectures.">
+    <meta property="og:title" content="Chaitanya Patil | Specialist Programmer">
+    <meta property="og:image" content="assets/profile.jpg">
+    <title>Chaitanya Patil | Java Full Stack Specialist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <style>
+        :root { --crimson: #05eafa; --obsidian: #0a0a0a; --charcoal: #141414; --text-main: #f1f1f1; --text-dim: #888; }
+        body { background-color: var(--obsidian); color: var(--text-main); font-family: 'Space Grotesk', sans-serif; line-height: 1.6; overflow-x: hidden; }
+        
+        #magic-glow { position: fixed; width: 900px; height: 900px; background: radial-gradient(circle, rgba(5, 234, 250, 0.05) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: -1; transform: translate(-50%, -50%); }
+        .navbar { backdrop-filter: blur(15px); background: rgba(10, 10, 10, 0.8); border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .crimson-text { color: var(--crimson); }
+        .btn-crimson { background: var(--crimson); color: #000; font-weight: 700; padding: 15px 40px; border-radius: 10px; transition: 0.3s; text-decoration: none; display: inline-block; border: none; }
+        .btn-crimson:hover { background: #fff; color: #000; box-shadow: 0 0 25px var(--crimson); transform: translateY(-3px); }
+
+        .card-glass { background: var(--charcoal); border: 1px solid rgba(255,255,255,0.05); border-radius: 24px; padding: 40px; transition: 0.4s; height: 100%; }
+        .card-glass:hover { border-color: var(--crimson); transform: translateY(-10px); }
+
+        .hero-img-wrapper { position: relative; display: inline-block; }
+        .hero-img-wrapper img { width: 100%; max-width: 400px; border-radius: 30px; border: 1px solid rgba(5, 234, 250, 0.3); filter: grayscale(100%) contrast(1.1); transition: 0.5s; }
+        .hero-img-wrapper:hover img { filter: grayscale(0%); }
+        .hero-img-wrapper::after { content: ''; position: absolute; top: 15px; left: 15px; width: 100%; height: 100%; border: 2px solid var(--crimson); border-radius: 30px; z-index: -1; opacity: 0.2; }
+
+        .project-preview { width: 100%; height: 260px; background: #000; border-radius: 15px; margin-bottom: 25px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); }
+        .project-preview img { width: 100%; height: 100%; object-fit: cover; opacity: 0.6; transition: 0.5s; }
+        .card-glass:hover img { opacity: 1; transform: scale(1.05); }
+
+        .timeline-box { border-left: 2px solid var(--crimson); padding-left: 30px; position: relative; margin-left: 10px; }
+        .timeline-box::before { content: ''; position: absolute; left: -9px; top: 0; width: 16px; height: 16px; background: var(--crimson); border-radius: 50%; box-shadow: 0 0 15px var(--crimson); }
+
+        .terminal-header { background: #333; padding: 10px; border-radius: 10px 10px 0 0; display: flex; gap: 5px; }
+        .dot { width: 10px; height: 10px; border-radius: 50%; }
+        .terminal-body { background: #000; padding: 25px; border-radius: 0 0 10px 10px; font-family: 'JetBrains Mono'; font-size: 0.85rem; color: #05eafa; border: 1px solid #333; }
+        
+        .stat-box { border-right: 1px solid rgba(255,255,255,0.1); }
+        .stat-box:last-child { border-right: none; }
+    </style>
+</head>
+<body>
+
+    <div id="magic-glow"></div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">CHAITANYA<span class="crimson-text">.P</span></a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-4">
+                    <li class="nav-item"><a class="nav-link" href="#skills">Capabilities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Systems</a></li>
+                    <li class="nav-item"><a href="mailto:wchaitanyapatil@gmail.com" class="btn btn-outline-light btn-sm px-4 rounded-pill">Initialize_Chat</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container py-5 mt-5">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-lg-7" data-aos="fade-up">
+<div class="mono crimson-text mb-4">// SYS_STATUS: ACTIVE_DEVELOPER_CORE</div>                <h1 class="display-1 fw-bold mb-4" style="line-height: 0.9; letter-spacing: -3px;">ENGINEERING<br><span class="crimson-text">PERFORMANCE.</span></h1>
+                <p class="fs-4 text-dim mb-5 col-lg-10">
+                    Java Full Stack Specialist dedicated to architecting high-performance backends and seamless digital experiences at <b>Do It Infosystems</b>.
+                </p>
+               <div class="d-flex gap-4">
+                    <a href="#projects" class="btn-crimson">DEPLOY_REPOS</a>
+                    <a href="resume.pdf" target="_blank" class="text-white text-decoration-none fw-bold pt-3 border-bottom border-crimson">ACCESS_RESUME.PDF</a>
+                </div>
+            </div>
+            <div class="col-lg-5 text-center mt-5 mt-lg-0" data-aos="zoom-in">
+                <div class="hero-img-wrapper">
+                    <img src="assets/profile.jpg" alt="Chaitanya Patil">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container py-5">
+        <h2 class="fw-bold mb-5"><span class="crimson-text">01_</span> CORE_COMPETENCIES</h2>
+        <div class="row g-4">
+            <div class="col-md-3" data-aos="fade-up">
+                <div class="card-glass text-center p-4">
+                    <i class="fab fa-java fa-3x crimson-text mb-3"></i>
+                    <h5 class="fw-bold">Java Core</h5>
+                    <p class="small text-dim">Multithreading, Streams, JVM Optimization</p>
+                </div>
+            </div>
+            <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-glass text-center p-4">
+                    <i class="fas fa-server fa-3x crimson-text mb-3"></i>
+                    <h5 class="fw-bold">Spring Stack</h5>
+                    <p class="small text-dim">Boot, Security, Data JPA, Microservices</p>
+                </div>
+            </div>
+            <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-glass text-center p-4">
+                    <i class="fas fa-database fa-3x crimson-text mb-3"></i>
+                    <h5 class="fw-bold">RDBMS Design</h5>
+                    <p class="small text-dim">EER Modeling, Indexing, Transaction Mgmt</p>
+                </div>
+            </div>
+            <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-glass text-center p-4">
+                    <i class="fas fa-layer-group fa-3x crimson-text mb-3"></i>
+                    <h5 class="fw-bold">Full Stack</h5>
+                    <p class="small text-dim">HTML5, CSS3, JS, Bootstrap Integration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="card-glass p-lg-5" data-aos="fade-up">
+            <div class="row align-items-center">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-4"><span class="crimson-text">02_</span> SYSTEM_ARCHITECTURE</h2>
+                    <p class="fs-5 mb-4 text-dim">Implementing the <b>Controller-Service-Repository</b> pattern to ensure maximum scalability and clean separation of concerns.</p>
+                    <div class="row g-3">
+                        <div class="col-6 stat-box"><h4 class="fw-bold crimson-text">100%</h4><p class="small text-dim">ACID Compliant</p></div>
+                        <div class="col-6 stat-box"><h4 class="fw-bold crimson-text">Secure</h4><p class="small text-dim">BCrypt Encryption</p></div>
+                    </div>
+                </div>
+                <div class="col-lg-7 mt-4 mt-lg-0">
+                    <div class="terminal-header">
+                        <div class="dot" style="background:#ff5f56"></div>
+                        <div class="dot" style="background:#ffbd2e"></div>
+                        <div class="dot" style="background:#27c93f"></div>
+                        <span class="ms-auto mono small text-dim">AuthService.java</span>
+                    </div>
+                    <div class="terminal-body">
+                        <span style="color:#f81ce5">@Service</span><br>
+                        <span style="color:#fff">public class</span> <span style="color:#0070f3">SecurityManager</span> {<br>
+                        &nbsp;&nbsp;<span style="color:#f81ce5">@Autowired</span><br>
+                        &nbsp;&nbsp;<span style="color:#fff">private</span> PasswordEncoder encoder;<br><br>
+                        &nbsp;&nbsp;<span style="color:#fff">public boolean</span> validate(User u) {<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;String hash = encoder.encode(u.getPass());<br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#888">// Executing persistence logic...</span><br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#fff">return</span> repository.save(hash) != <span style="color:#f81ce5">null</span>;<br>
+                        &nbsp;&nbsp;}<br>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <h2 class="fw-bold mb-5"><span class="crimson-text">03_</span> WORK_HISTORY</h2>
+        <div class="timeline-box" data-aos="fade-up">
+            <div class="mb-5">
+                <h3 class="fw-bold mb-1">Java Full Stack Specialist <span class="crimson-text">@ Do It Infosystems</span></h3>
+                <p class="mono small text-dim mb-3">MAY 2025 — PRESENT | PRODUCTION LEVEL</p>
+                <ul class="text-dim fs-5">
+                    <li>Developed RESTful API endpoints for enterprise management systems.</li>
+                    <li>Integrated Hibernate ORM to handle complex database schemas.</li>
+                    <li>Collaborated on security protocols for internal data integrity.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+ <section class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-5" data-aos="fade-right">
+                <h2 class="fw-bold mb-4">DATABASE<br><span class="crimson-text">EER MODELING</span></h2>
+                <p class="text-dim fs-5">
+                    Detailed relational design for the <b>Pro-Fit E-Commerce</b> ecosystem, featuring complex entity mapping for:
+                </p>
+                <ul class="list-unstyled text-dim mono small">
+                    <li class="mb-2"><i class="fas fa-check crimson-text me-2"></i> Multi-Vendor Registration Flow</li>
+                    <li class="mb-2"><i class="fas fa-check crimson-text me-2"></i> Dynamic Product Variant Architecture</li>
+                    <li class="mb-2"><i class="fas fa-check crimson-text me-2"></i> Secure User Order & Cart Management</li>
+                </ul>
+            </div>
+            <div class="col-lg-7 mt-5 mt-lg-0" data-aos="fade-left">
+                <div class="project-preview shadow-lg" style="height: auto; min-height: 450px; border: 1px solid rgba(5, 234, 250, 0.1); background: transparent;">
+                    <img src="assets/eer-diagram.png" alt="Pro-Fit EER Diagram" style="width:100%; height:100%; object-fit: contain; opacity: 1;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container py-5">
+        <h2 class="fw-bold mb-5 text-center"><span class="crimson-text">04_</span> FEATURED_DEVELOPMENTS</h2>
+        <div class="row g-4">
+            <div class="col-md-6" data-aos="zoom-in">
+                <div class="card-glass">
+                    <div class="project-preview"><img src="assets/profit-demo.jpg" alt="Pro-Fit"></div>
+                    <h4 class="fw-bold mb-3">PRO-FIT E-COMMERCE</h4>
+                    <p class="text-dim mb-4">A complete backend architecture for apparel retail using Java Servlets and secure session handling.</p>
+                    <div class="d-flex gap-2"><span class="badge border border-info crimson-text">JAVA EE</span><span class="badge border border-info crimson-text">MYSQL</span></div>
+                </div>
+            </div>
+            <div class="col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                <div class="card-glass">
+                    <div class="project-preview"><img src="assets/iron-paradise.jpg" alt="Iron Paradise"></div>
+                    <h4 class="fw-bold mb-3">IRON PARADISE</h4>
+                    <p class="text-dim mb-4">Enterprise management system utilizing Spring Boot and Hibernate for scalable subscription tracking.</p>
+                    <div class="d-flex gap-2"><span class="badge border border-info crimson-text">SPRING</span><span class="badge border border-info crimson-text">BOOT</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="container py-5">
+        <h2 class="fw-bold mb-5"><span class="crimson-text">05_</span> EVOLUTION_ROADMAP</h2>
+        <div class="row g-4">
+            <div class="col-lg-4" data-aos="fade-up">
+                <div class="card-glass border-0" style="background: linear-gradient(145deg, #141414, #0a0a0a);">
+                    <div class="mono crimson-text mb-3">Q1_MASTERING</div>
+                    <h5 class="fw-bold">Microservices</h5>
+                    <p class="text-dim small">Implementing service discovery and API gateways using Spring Cloud and Netflix Eureka.</p>
+                </div>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-glass border-0" style="background: linear-gradient(145deg, #141414, #0a0a0a);">
+                    <div class="mono crimson-text mb-3">Q2_EXPLORING</div>
+                    <h5 class="fw-bold">Containerization</h5>
+                    <p class="text-dim small">Deploying Java applications in Docker containers and managing orchestration with Kubernetes.</p>
+                </div>
+            </div>
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-glass border-0" style="background: linear-gradient(145deg, #141414, #0a0a0a);">
+                    <div class="mono crimson-text mb-3">Q3_INTEGRATING</div>
+                    <h5 class="fw-bold">Cloud Native</h5>
+                    <p class="text-dim small">Migrating local MySQL databases to AWS RDS and utilizing S3 for static asset storage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container py-5 mt-5 text-center">
+        <hr class="border-secondary opacity-25 mb-5">
+        <h2 class="fw-bold mb-4 display-3">DEPLOY<br><span class="crimson-text">CONTACT.</span></h2>
+        <a href="mailto:wchaitanyapatil@gmail.com" class="btn-crimson">INITIALIZE_EMAIL</a>
+        <div class="mt-5 d-flex justify-content-center gap-5 fs-2">
+            <a href="https://github.com/wchaitanyapatil" target="_blank" class="crimson-text">
+                <i class="fab fa-github"></i>
+            </a>
+            
+            <a href="https://linkedin.com/in/wchaitanya-patil" target="_blank" class="crimson-text">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+        <p class="mt-5 small text-dim mono opacity-50">© 2026 CHAITANYA PATIL // ALL_SYSTEMS_OPERATIONAL</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        const glow = document.getElementById('magic-glow');
+        document.addEventListener('mousemove', (e) => { glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px'; });
+    </script>
+</body>
+</html>
